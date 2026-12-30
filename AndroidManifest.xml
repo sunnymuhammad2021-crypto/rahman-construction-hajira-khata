@@ -1,0 +1,4 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.rahman.hajira" android:versionCode="6" android:versionName="3.3">
+<application android:label="RAHMAN CONSTRUCTION" android:icon="@drawable/icon" android:debuggable="false" android:theme="@style/T">
+<activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden" android:windowSoftInputMode="adjustResize">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity></application></manifest>
