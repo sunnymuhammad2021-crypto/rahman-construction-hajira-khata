@@ -48,3 +48,5 @@ The APK is written to `out/RahmanConstruction.apk`.
 
 ## বিল্ড (সংক্ষেপে)
 Ubuntu-তে উপরের প্যাকেজগুলো ইনস্টল করে `bash build.sh` চালান। আপডেট ইনস্টলের জন্য আগের keystore ব্যবহার করুন।
+
+![App Screenshot](screenshots/YOUR_IMAGE_NAME.jpg)
